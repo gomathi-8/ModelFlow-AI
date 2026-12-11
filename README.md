@@ -76,4 +76,4 @@ The app opens at http://localhost:8501
 
 ## Author
 
-Gomathi
+GOMATHI S
